@@ -46,8 +46,8 @@ def init_db():
         db.session.commit()
 
 # Inicialización de la base de datos y migraciones
-with app.app_context():
-    init_db()
+#with app.app_context():
+#    init_db()
 
 # --- Agrega esta función para que LoginManager sepa cómo encontrar a los usuarios ---
 @login_manager.user_loader
